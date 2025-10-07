@@ -26,10 +26,10 @@ def test_count_common_elements():
 
     # Тест 5: Только один список
     result = count_common_elements([1, 2, 3])
-    assert result == 3, f"Ожидалось 3, получено {result}"
+    assert result == 3, f"Ожидалось 3, полчено {result}"
     print("✔ Тест 5 пройден: один список")
 
 
 if __name__ == "__main__":
     test_count_common_elements()
-    print("\n✅ Все тесты пройдены успешно!")
+    print("\n Все тесты пройдены успешно!")
